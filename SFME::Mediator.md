@@ -11,6 +11,17 @@ A complete example can be found [here](#example)
 
 ### EventManager <a id="event-manager"></a>
 Content for EventManager.
+#### Definition
+```cpp
+
+namespace sfme::mediator
+{
+    class EventManager
+    {
+      //! Contents
+    };
+}
+```
 
 ### BaseEvent <a id="base-event"></a>
 Content for BaseEvent.
