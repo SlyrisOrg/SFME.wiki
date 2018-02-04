@@ -23,6 +23,7 @@ Content for EventManager.
 **TEvent** must be a class derived from BaseEvent.
 
 #### Who can i use it ?
+
 ```cpp
 #include <SFME/mediator/mediator.hpp>
 #include "InputEvent.hpp"
@@ -38,6 +39,11 @@ int main()
     evtMgr.emit<ShutdownEvent>();
     return 0;
 }
+```
+#### Member function : subscribe
+```cpp
+    template <typename TEvent, typename TReceiver>
+    void subscribe(TReceiver &receiver) noexcept;
 ```
 
 ### BaseEvent <a id="base-event"></a>
