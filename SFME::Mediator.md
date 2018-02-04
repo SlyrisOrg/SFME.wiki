@@ -52,6 +52,9 @@ int main()
     template <typename TEvent, typename TReceiver>
     void subscribe(TReceiver &receiver) noexcept;
 ```
+##### Template parameters
+* **TEvent**: Represents the type of event you want to subscribe.
+* **Receiver**: Represents the instance of the class that wishes to subscribe to this type of event.
 
 ### BaseEvent <a id="base-event"></a>
 Content for BaseEvent.
