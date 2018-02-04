@@ -19,6 +19,9 @@ Content for EventManager.
 * **TEvent**: The type of event you wish to broadcast.
 * **Args**: The arguments possibly necessary to the creation of the TEvent object.
 
+##### Notes
+**TEvent** TEvent must be a class derived from InsideEvents.
+
 ##### Who can i use it ?
 ```cpp
 #include <SFME/mediator/mediator.hpp>
