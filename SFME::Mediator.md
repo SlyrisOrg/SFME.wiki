@@ -59,6 +59,28 @@ int main()
 ##### Notes
 * **TEvent** must be a class derived from BaseEvent.
 
+#### Who can i use it ?
+
+```cpp
+#include <SFME/mediator/mediator.hpp>
+#include "InputEvent.hpp"
+
+class Example : public sfme::mediator::Receiver<Example>
+{
+    Example(sfme::mediator::EventManager& evtMgr) noexcept
+    {
+        evtMgr.subscribe<InputEvent>(*this);
+    }
+};
+
+int main() 
+{
+    sfme::mediator::EventManager evtMgr;
+    Example ex(evtMgr);
+    return 0;
+}
+```
+
 ### BaseEvent <a id="base-event"></a>
 Content for BaseEvent.
 
