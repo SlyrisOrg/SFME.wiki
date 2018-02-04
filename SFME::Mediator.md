@@ -21,11 +21,19 @@ Content for EventManager.
 
 ##### Who can i use it ?
 ```cpp
-sfme::mediator::EventManager evtMgr;
-// InputEvent constructor take 1 arguments
-evtMgr.emit<InputEvent>(keycode)
-// ShutdownEvent is default constructible
-evtMgr.emit<ShutDownEvent>(keycode)
+#include <SFME/mediator/mediator.hpp>
+#include "InputEvent.hpp"
+#include "ShutdownEvent.hpp"
+
+int main() 
+{
+    sfme::mediator::EventManager evtMgr;
+    // InputEvent constructor take 1 arguments
+    evtMgr.emit<InputEvent>(keycode)
+    // ShutdownEvent is default constructible
+    evtMgr.emit<ShutdownEvent>()
+    return 0;
+}
 ```
 
 ### BaseEvent <a id="base-event"></a>
