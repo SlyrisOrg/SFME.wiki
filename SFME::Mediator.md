@@ -68,6 +68,7 @@ int main()
 
 class Example : public sfme::mediator::Receiver<Example>
 {
+public:
     Example(sfme::mediator::EventManager& evtMgr) noexcept
     {
         evtMgr.subscribe<InputEvent>(*this);
