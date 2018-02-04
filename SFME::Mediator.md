@@ -11,6 +11,8 @@ A complete example can be found [here](#example)
 ### EventManager <a id="event-manager"></a>
 Content for EventManager.
 #### Member function : emit
+<img src="https://image.noelshack.com/fichiers/2018/05/7/1517762103-eventmanageremit.png" width="400" height="400" />
+
 ```cpp
     template <typename TEvent, typename ... Args>
     void emit(Args &&... args) noexcept;
