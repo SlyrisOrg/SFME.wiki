@@ -22,10 +22,10 @@ Content for EventManager.
 ```
 ##### Template parameters
 * **TEvent**: The type of event you wish to broadcast.
-* **Args**: The arguments possibly necessary to the creation of the TEvent object.
+* **Args**: The arguments possibly necessary to the creation of the **TEvent** object.
 
 ##### Notes
-* **TEvent** must be a class derived from BaseEvent.
+* **TEvent** must be a class derived from **BaseEvent** class.
 
 #### Who can i use it ?
 
@@ -57,7 +57,8 @@ int main()
 * **Receiver**: Represents the instance of the class that wishes to subscribe to this type of event.
 
 ##### Notes
-* **TEvent** must be a class derived from BaseEvent.
+* **TEvent** must be a class derived from **BaseEvent** class.
+* The instance that uses the subscribe member function must be derived from the **Receiver** class. The use of the **CRTP** is here only for readability.
 
 #### Who can i use it ?
 
