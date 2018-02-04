@@ -9,7 +9,7 @@ Welcome to the page of the SFME::Mediator module
 A complete example can be found [here](#example)
 
 ## Class Diagram
-<img src="https://image.noelshack.com/fichiers/2018/05/7/1517762547-class-diagram.png" width="90%" height="90%" />
+<img src="https://image.noelshack.com/fichiers/2018/05/7/1517762547-class-diagram.png" width="100%" height="100%" />
 
 <img src="https://image.noelshack.com/fichiers/2018/05/7/1517774164-classdiagram2.png" width="70%" height="70%" />
 
