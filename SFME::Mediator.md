@@ -20,7 +20,7 @@ Content for EventManager.
 * **Args**: The arguments possibly necessary to the creation of the TEvent object.
 
 ##### Notes
-**TEvent** must be a class derived from InsideEvents.
+**TEvent** must be a class derived from BaseEvent.
 
 ##### Who can i use it ?
 ```cpp
