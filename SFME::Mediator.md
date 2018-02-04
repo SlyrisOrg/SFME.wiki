@@ -56,6 +56,9 @@ int main()
 * **TEvent**: Represents the type of event you want to subscribe.
 * **Receiver**: Represents the instance of the class that wishes to subscribe to this type of event.
 
+##### Notes
+* **TEvent** must be a class derived from BaseEvent.
+
 ### BaseEvent <a id="base-event"></a>
 Content for BaseEvent.
 
