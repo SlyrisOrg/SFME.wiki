@@ -41,7 +41,8 @@ int main()
 }
 ```
 #### Member function : subscribe
-![SubscribeImage](https://image.noelshack.com/fichiers/2018/05/7/1517760968-eventmanagersubscribe.png =250x250)
+<img src="https://image.noelshack.com/fichiers/2018/05/7/1517760968-eventmanagersubscribe.png" width="400" height="400" />
+
 ```cpp
     template <typename TEvent, typename TReceiver>
     void subscribe(TReceiver &receiver) noexcept;
