@@ -19,6 +19,15 @@ Content for EventManager.
 * **TEvent**: The type of event you wish to broadcast.
 * **Args**: The arguments possibly necessary to the creation of the TEvent object.
 
+##### Who can i use it ?
+```cpp
+sfme::mediator::EventManager evtMgr;
+// InputEvent constructor take 1 arguments
+evtMgr.emit<InputEvent>(keycode)
+// ShutdownEvent is default constructible
+evtMgr.emit<ShutDownEvent>(keycode)
+```
+
 ### BaseEvent <a id="base-event"></a>
 Content for BaseEvent.
 
