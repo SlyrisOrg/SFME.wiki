@@ -8,4 +8,4 @@ Here is a matrix of the modules of SFME. Click on each module to get more detail
 
 | Modules  |                                                    Description                                                   | Dependencies           |
 |----------|:----------------------------------------------------------------------------------------------------------------:|------------------------|
-| [Mediator]() | Implementation of the design pattern: [Mediator](http://www.goprod.bouhours.net/?lang=en&page=pattern&pat_id=14) | Core::Log, Core::Utils |
+| [Mediator](https://github.com/Milerius/SFME/wiki/Modules-:-Mediator) | Implementation of the design pattern: [Mediator](http://www.goprod.bouhours.net/?lang=en&page=pattern&pat_id=14) | Core::Log, Core::Utils |
