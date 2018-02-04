@@ -18,7 +18,7 @@ Content for EventManager.
 ```
 ##### Template parameters
 * **TEvent**: The type of event you wish to broadcast.
-* **Args**: The arguments possibly necessary to the creation of your objects.
+* **Args**: The arguments possibly necessary to the creation of the TEvent object.
 
 ### BaseEvent <a id="base-event"></a>
 Content for BaseEvent.
