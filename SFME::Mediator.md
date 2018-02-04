@@ -6,7 +6,6 @@ Welcome to the page of the SFME::Mediator module
 *   [BaseEvent](#base-event)
 *   [Receiver](#receiver)
 
-## Example
 A complete example can be found [here](#example)
 
 ### EventManager <a id="event-manager"></a>
