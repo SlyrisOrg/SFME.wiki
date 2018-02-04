@@ -11,17 +11,14 @@ A complete example can be found [here](#example)
 
 ### EventManager <a id="event-manager"></a>
 Content for EventManager.
-#### Definition
+#### Member function : emit
 ```cpp
-
-namespace sfme::mediator
-{
-    class EventManager
-    {
-      //! Contents
-    };
-}
+    template <typename TEvent, typename ... Args>
+    void emit(Args &&... args) noexcept;
 ```
+##### Template parameters
+* **TEvent**: The type of event you wish to broadcast.
+* **Args**: The arguments possibly necessary to the creation of your objects.
 
 ### BaseEvent <a id="base-event"></a>
 Content for BaseEvent.
