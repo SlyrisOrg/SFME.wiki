@@ -22,7 +22,7 @@ Content for EventManager.
 ##### Notes
 **TEvent** must be a class derived from BaseEvent.
 
-##### Who can i use it ?
+#### Who can i use it ?
 ```cpp
 #include <SFME/mediator/mediator.hpp>
 #include "InputEvent.hpp"
