@@ -41,6 +41,7 @@ int main()
 }
 ```
 #### Member function : subscribe
+![SubscribeImage](https://imgur.com/a/jPHYj)
 ```cpp
     template <typename TEvent, typename TReceiver>
     void subscribe(TReceiver &receiver) noexcept;
