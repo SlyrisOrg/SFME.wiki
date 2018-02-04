@@ -1,1 +1,1 @@
-Welcome to the page of the Mediator Modules
+Welcome to the page of the SFME::Mediator module
