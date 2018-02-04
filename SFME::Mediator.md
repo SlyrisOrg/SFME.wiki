@@ -29,7 +29,8 @@ int main()
 {
     sfme::mediator::EventManager evtMgr;
     // InputEvent constructor take 1 arguments
-    evtMgr.emit<InputEvent>(keycode);
+    // constructor -> InputEvent(char keycode);
+    evtMgr.emit<InputEvent>('a');
     // ShutdownEvent is default constructible
     evtMgr.emit<ShutdownEvent>();
     return 0;
