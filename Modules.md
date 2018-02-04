@@ -5,3 +5,7 @@ SFME is separated into different modules that each represent a specific feature.
 ## Modules Overview
 
 Here is a matrix of the modules of SFME. Click on each module to get more detailed information.
+
+| Modules  |                                                    Description                                                   | Depandancies           |
+|----------|:----------------------------------------------------------------------------------------------------------------:|------------------------|
+| Mediator | Implementation of the design pattern: [Mediator](http://www.goprod.bouhours.net/?lang=en&page=pattern&pat_id=14) | Core::Log, Core::Utils |
