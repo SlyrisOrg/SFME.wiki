@@ -11,6 +11,8 @@ A complete example can be found [here](#example)
 ## Class Diagram
 <img src="https://image.noelshack.com/fichiers/2018/05/7/1517762547-class-diagram.png" width="600" height="500" />
 
+<img src="https://image.noelshack.com/fichiers/2018/05/7/1517774164-classdiagram2.png" width="600" height="500" />
+
 ### EventManager <a id="event-manager"></a>
 Content for EventManager.
 #### Member function : emit
