@@ -64,14 +64,21 @@ int main()
 
 ```cpp
 #include <SFME/mediator/mediator.hpp>
-#include "InputEvent.hpp"
+
+struct InputEvent : sfme::mediator::BaseEvent
+{
+};
 
 class Example : public sfme::mediator::Receiver<Example>
 {
 public:
-    Example(sfme::mediator::EventManager& evtMgr) noexcept
+    Example(sfme::mediator::EventManager &evtMgr) noexcept
     {
         evtMgr.subscribe<InputEvent>(*this);
+    }
+
+    void receive([[maybe_unused]] const InputEvent& evt) noexcept
+    {
     }
 };
 
