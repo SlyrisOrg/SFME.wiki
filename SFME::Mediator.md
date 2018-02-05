@@ -103,7 +103,9 @@ int main()
 ```
 
 ### BaseEvent <a id="base-event"></a>
-Content for BaseEvent.
+
+This class is the parent class of all **SFME** events, so if you want to create your own events you must inherit from this class.
+
 #### Member function : showEvents
 ```cpp
 void showEvents(std::string_view eventName) const noexcept;
