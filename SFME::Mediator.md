@@ -121,6 +121,24 @@ void showEvents(std::string_view eventName) const noexcept;
 ##### Parameters
 * **eventName** is the name of the event to display in the logger, when you compile in release no display is performed.
 
+##### Who can i use it ?
+```cpp
+#include <SFME/mediator/base_event.hpp>
+
+struct FooEvents : public sfme::mediator::BaseEvent
+{
+    FooEvents()
+    {
+        showEvents("FooEvents");
+    }
+};
+
+int main()
+{
+    FooEvents evt;
+    return 0;
+}
+```
 
 ### Receiver <a id="receiver"></a>
 Content for Receiver.
