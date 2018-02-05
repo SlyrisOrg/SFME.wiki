@@ -116,7 +116,7 @@ This class is the parent class of all **SFME** events, so if you want to create 
 
 #### Member function : showEvents
 
-<img src="https://image.noelshack.com/fichiers/2018/06/1/1517864869-baseventshowevents.png" width="50%" height="50%" />
+<img src="https://image.noelshack.com/fichiers/2018/06/1/1517864869-baseventshowevents.png" width="40%" height="40%" />
 
 ```cpp
 void showEvents(std::string_view eventName) const noexcept;
