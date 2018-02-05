@@ -109,8 +109,8 @@ int main()
     return 0;
 }
 ```
-
-### BaseEvent <a id="base-event"></a>
+<a id="base-event"></a>
+### BaseEvent
 
 This class is the parent class of all **SFME** events, so if you want to create your own events you must inherit from this class.
 
@@ -142,8 +142,8 @@ int main()
     return 0;
 }
 ```
- <a id="receiver"></a
-### Receiver>
+<a id="receiver"></a>
+### Receiver
 Content for Receiver.
 
 ### Example <a id="example"></a>
