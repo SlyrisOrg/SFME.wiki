@@ -69,6 +69,9 @@ int main()
     template <typename TEvent, typename TReceiver>
     void subscribe(TReceiver &receiver) noexcept;
 ```
+##### Purpose
+This function is used to **subscribe** to a certain type of event, when someone will send this type of event, all those who have subscribed to this event will receive it.
+
 ##### Template parameters
 * **TEvent**: Represents the type of event you want to subscribe.
 * **Receiver**: Represents the instance of the class that wishes to subscribe to this type of event.
