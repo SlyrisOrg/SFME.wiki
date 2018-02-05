@@ -77,7 +77,7 @@ int main()
 * **TEvent** must be a class derived from **BaseEvent** class.
 * The instance that uses the subscribe member function must be derived from the **Receiver** class. The use of the **CRTP** is here only for readability.
 
-#### Who can i use it ?
+##### Who can i use it ?
 
 ```cpp
 #include <SFME/mediator/mediator.hpp>
