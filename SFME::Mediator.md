@@ -104,6 +104,10 @@ int main()
 
 ### BaseEvent <a id="base-event"></a>
 Content for BaseEvent.
+#### Member function : showEvents
+```cpp
+void showEvents(std::string_view str) const noexcept;
+```
 
 ### Receiver <a id="receiver"></a>
 Content for Receiver.
