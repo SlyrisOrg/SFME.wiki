@@ -106,8 +106,11 @@ int main()
 Content for BaseEvent.
 #### Member function : showEvents
 ```cpp
-void showEvents(std::string_view str) const noexcept;
+void showEvents(std::string_view eventName) const noexcept;
 ```
+##### Parameters
+* **eventName** is the name of the event to display in the logger, when you compile in release no display is performed.
+
 
 ### Receiver <a id="receiver"></a>
 Content for Receiver.
