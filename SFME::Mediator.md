@@ -14,7 +14,9 @@ A complete example can be found [here](#example)
 <img src="https://image.noelshack.com/fichiers/2018/05/7/1517774164-classdiagram2.png" width="70%" height="70%" />
 
 ### EventManager <a id="event-manager"></a>
-Content for EventManager.
+
+This class represents the **SFME** EventManager, you will be able to send and receive events through his class.
+
 #### Member function : emit
 <img src="https://image.noelshack.com/fichiers/2018/05/7/1517762103-eventmanageremit.png" width="400" height="400" />
 
