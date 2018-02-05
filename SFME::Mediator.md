@@ -34,7 +34,7 @@ This function is used to **emit** a certain type of event to which all those who
 ##### Notes
 * **TEvent** must be a class derived from **BaseEvent** class.
 
-#### Who can i use it ?
+##### Who can i use it ?
 
 ```cpp
 #include <SFME/mediator/mediator.hpp>
