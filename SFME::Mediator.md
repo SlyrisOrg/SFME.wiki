@@ -62,6 +62,7 @@ int main()
     return 0;
 }
 ```
+<a id="subscribe-anchor"></a>
 #### Member function : subscribe
 <img src="https://image.noelshack.com/fichiers/2018/05/7/1517760968-eventmanagersubscribe.png" width="400" height="400" />
 
@@ -144,7 +145,7 @@ int main()
 ```
 <a id="receiver"></a>
 ### Receiver
-Content for Receiver.
+This class is the class from which you will inherit if you want to be considered as a **receiver** by the event manager, then you will be able to register to the types of events that interest you with the function [subscribe](#subscribe-anchor)
 
 ### Example <a id="example"></a>
 Content of the examples.
