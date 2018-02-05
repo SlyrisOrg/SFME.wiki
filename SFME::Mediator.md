@@ -24,6 +24,9 @@ This class represents the **SFME** EventManager, you will be able to send and re
     template <typename TEvent, typename ... Args>
     void emit(Args &&... args) noexcept;
 ```
+##### Purpose
+This function is used to **emit** a certain type of event to which all those who have subscribed to this event will receive it.
+
 ##### Template parameters
 * **TEvent**: The type of event you wish to broadcast.
 * **Args**: The arguments possibly necessary to the creation of the **TEvent** object.
