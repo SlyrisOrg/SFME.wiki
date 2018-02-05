@@ -115,6 +115,9 @@ int main()
 This class is the parent class of all **SFME** events, so if you want to create your own events you must inherit from this class.
 
 #### Member function : showEvents
+
+<img src="https://image.noelshack.com/fichiers/2018/06/1/1517864869-baseventshowevents.png" width="400" height="400" />
+
 ```cpp
 void showEvents(std::string_view eventName) const noexcept;
 ```
