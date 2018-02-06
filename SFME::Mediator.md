@@ -34,7 +34,7 @@ This function is used to **emit** a certain type of event to which all those who
 ##### Notes
 * **TEvent** must be a class derived from **BaseEvent** class.
 
-##### Who can i use it ?
+##### How can i use it ?
 
 ```cpp
 #include <SFME/mediator/mediator.hpp>
@@ -81,7 +81,7 @@ This function is used to **subscribe** to a certain type of event, when someone 
 * **TEvent** must be a class derived from **BaseEvent** class.
 * The instance that uses the subscribe member function must be derived from the **Receiver** class. The use of the **CRTP** is here only for readability.
 
-##### Who can i use it ?
+##### How can i use it ?
 
 ```cpp
 #include <SFME/mediator/mediator.hpp>
@@ -125,7 +125,7 @@ void showEvents(std::string_view eventName) const noexcept;
 ##### Parameters
 * **eventName** is the name of the event to display in the logger, when you compile in release no display is performed.
 
-##### Who can i use it ?
+##### How can i use it ?
 ```cpp
 #include <SFME/mediator/base_event.hpp>
 
