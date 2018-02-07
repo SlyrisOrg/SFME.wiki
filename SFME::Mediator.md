@@ -145,7 +145,7 @@ int main()
 }
 ```
 <a id="receiver"></a>
-### Receiver
+### [Receiver](https://github.com/SlyrisOrg/SFME/blob/master/SFME/mediator/SFME/mediator/receiver.hpp)
 This class is the class from which you will inherit if you want to be considered as a **receiver** by the event manager, then you will be able to register to the types of events that interest you with the function [subscribe](#subscribe-anchor)
 
 ### Example <a id="example"></a>
