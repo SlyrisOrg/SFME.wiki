@@ -8,6 +8,8 @@ Welcome to the page of the SFME::Mediator module
 
 A complete example can be found [here](#example)
 
+Include hierarchy can be found [here](#include-hierarchy)
+
 ## Class Diagram
 <img src="https://image.noelshack.com/fichiers/2018/05/7/1517762547-class-diagram.png" width="100%" height="100%" />
 
@@ -148,6 +150,10 @@ int main()
 ### [Receiver](https://github.com/SlyrisOrg/SFME/blob/master/SFME/mediator/SFME/mediator/receiver.hpp)
 This class is the class from which you will inherit if you want to be considered as a **receiver** by the event manager, then you will be able to register to the types of events that interest you with the function [subscribe](#subscribe-anchor)
 
-### Example <a id="example"></a>
+<a id="include-hierarchy"></a>
+### Include Hierarchy
+
+<a id="example"></a>
+### Example
 Content of the examples.
 
