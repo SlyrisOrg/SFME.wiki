@@ -152,6 +152,7 @@ This class is the class from which you will inherit if you want to be considered
 
 <a id="include-hierarchy"></a>
 ### Include Hierarchy
+<img src="https://image.noelshack.com/fichiers/2018/06/3/1517990448-mediator-include-hierarchy.png" width="100%" height="100%" />
 
 <a id="example"></a>
 ### Example
