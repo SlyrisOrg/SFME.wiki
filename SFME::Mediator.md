@@ -112,7 +112,7 @@ int main()
 }
 ```
 <a id="base-event"></a>
-### BaseEvent
+### [BaseEvent](https://github.com/SlyrisOrg/SFME/blob/master/SFME/mediator/SFME/mediator/base_event.hpp)
 
 This class is the parent class of all **SFME** events, so if you want to create your own events you must inherit from this class.
 
