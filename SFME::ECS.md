@@ -11,5 +11,4 @@ Include hierarchy can be found [here](#include-hierarchy)
 
 <a id="include-hierarchy"></a>
 ### Include Hierarchy
-<img src="https://preview.ibb.co/fAYhqn/includehierarchy.png" alt="includehierarchy" border="0" />
-BITE
+<img src="https://image.ibb.co/jQATVn/includehierarchy.png" width="100%" height="100%" />
