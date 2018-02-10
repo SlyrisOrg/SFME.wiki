@@ -6,6 +6,7 @@ SFME is separated into different modules that each represent a specific feature.
 
 Here is a matrix of the modules of SFME. Click on each module to get more detailed information.
 
-| Modules  |                                                    Description                                                   | Dependencies           |
+| Modules  |                                                    Description                                             | Dependencies           |
 |----------|:----------------------------------------------------------------------------------------------------------------:|------------------------|
 | [Mediator](https://github.com/Milerius/SFME/wiki/SFME::Mediator) | Implementation of the design pattern: [Mediator](http://www.goprod.bouhours.net/?lang=en&page=pattern&pat_id=14) | Core::Log, Core::Utils |
+| [ECS]() | Implementation of the design pattern: [ECS]() | SFME::Mediator, SFME::Timer
