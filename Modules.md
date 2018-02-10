@@ -9,4 +9,4 @@ Here is a matrix of the modules of SFME. Click on each module to get more detail
 | Modules  |                                                    Description                                             | Dependencies           |
 |----------|:----------------------------------------------------------------------------------------------------------------:|------------------------|
 | [Mediator](https://github.com/Milerius/SFME/wiki/SFME::Mediator) | Implementation of the design pattern: [Mediator](http://www.goprod.bouhours.net/?lang=en&page=pattern&pat_id=14) | Core::Log, Core::Utils |
-| [ECS]() | Implementation of the design pattern: [ECS](https://en.wikipedia.org/wiki/Entity%E2%80%93component%E2%80%93system) | SFME::Mediator, SFME::Timer
+| [ECS]() | Implementation of the design pattern: [ECS](https://en.wikipedia.org/wiki/Entity%E2%80%93component%E2%80%93system) | SFME::Mediator, SFME::Timer |
