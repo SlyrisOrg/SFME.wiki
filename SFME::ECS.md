@@ -14,6 +14,11 @@ Include hierarchy can be found [here](#include-hierarchy)
 
 This class will manage the **systems** of the entity component system. You will be able to `add`, `remove`, `retrieve` or `delete` systems through it.
 
+#### Constructor
+```cpp
+SystemManager(sfme::mediator::EventManager &evtMgr, EntityManager &ettMgr) noexcept;
+```
+
 <a id="include-hierarchy"></a>
 ### Include Hierarchy
 <img src="https://image.ibb.co/jQATVn/includehierarchy.png" width="100%" height="100%" />
