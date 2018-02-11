@@ -30,6 +30,13 @@ SystemManager(sfme::mediator::EventManager &evtMgr, EntityManager &ettMgr) noexc
 * **evtMgr** The [event manager](https://github.com/SlyrisOrg/SFME/wiki/SFME::Mediator#event-manager) will be provided to the system when it is created.
 * **ettMgr** The entity manager will be provided to the system when it is created.
 
+#### Member function : update
+```cpp
+void update() noexcept;
+```
+##### Notes
+This is the function that will update your **systems**.
+
 <a id="include-hierarchy"></a>
 ### Include Hierarchy
 <img src="https://image.ibb.co/jQATVn/includehierarchy.png" width="100%" height="100%" />
