@@ -62,6 +62,31 @@ void update() noexcept;
 This is the function that will update your **systems**.
 Based on the logic of the different kinds of [SFME systems](#system-work), this function will take care of updating your systems in the right order. If you decide to mark a system, it will be automatically deleted at the next loop turn through this function
 
+##### How can i use it
+```cpp
+#include <SFME/ecs/ecs.hpp>
+#include "ecs_common_example.hpp"
+
+int main()
+{
+    //! Managers
+    sfme::mediator::EventManager evtMgr;
+    sfme::example::EntityManager ettMgr;
+    sfme::ecs::SystemManager<sfme::example::EntityManager> systemMgr{evtMgr, ettMgr};
+
+    //! System Loading
+    systemMgr.loadSystems<sfme::example::system::PostUpdate,
+        sfme::example::system::PreUpdate,
+        sfme::example::system::Logic>();
+
+    //! Game Loop
+    for (int i = 0; i < 50000; ++i) {
+        systemMgr.update();
+    }
+    return 0;
+}
+```
+
 <a id="include-hierarchy"></a>
 ### Include Hierarchy
 <img src="https://image.ibb.co/jQATVn/includehierarchy.png" width="100%" height="100%" />
