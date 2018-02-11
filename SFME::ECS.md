@@ -12,7 +12,7 @@ Include hierarchy can be found [here](#include-hierarchy)
 <a id="system-work"></a>
 ### How works the System
 
-SFME systems are separated into different types:
+SFME have 3 differents kinds of systems:
 
 * **PreUpdate** -> Called at each loop turn before logical systems (for example ProcessInput, ProcessNetwork)
 * **LogicUpdate** -> Looped as long as it is allowed (for example GameLogic, Physics, Movement)
