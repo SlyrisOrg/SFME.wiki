@@ -16,7 +16,7 @@ SFME have 3 differents kinds of systems:
 
 * **PreUpdate** -> Called at each loop turn before logical systems (for example ProcessInput, ProcessNetwork)
 * **LogicUpdate** -> Looped as long as it is allowed (for example GameLogic, Physics, Movement)
-* **PostUpdate** -> Called at the end of the LogicUpdate (for example Rendering, Interpolation)
+* **PostUpdate** -> Called after the PreUpdate and the LogicUpdate. (for example Rendering, Interpolation)
 
 The pseudo code will look like this :
 ```cpp
@@ -60,6 +60,7 @@ void update() noexcept;
 ```
 ##### Notes
 This is the function that will update your **systems**.
+Based on the logic of the different kinds of SFME systems, this function will take care of updating your systems in the right order. If you decide to mark a system, it will be automatically deleted at the next loop turn through this function
 
 <a id="include-hierarchy"></a>
 ### Include Hierarchy
