@@ -12,6 +12,12 @@ Include hierarchy can be found [here](#include-hierarchy)
 <a id="system-work"></a>
 ### How works the System
 
+SFME systems are separated into different types:
+
+* PreUpdate -> Called at each loop turn before logical systems (for example ProcessInput, ProcessNetwork)
+* LogicUpdate -> Looped as long as it is allowed (for example GameLogic, Physics, Movement)
+* PostUpdate -> Called at the end of the LogicUpdate (for example Rendering, Interpolation)
+
 <a id="system-manager"></a>
 ### [SystemManager](https://github.com/SlyrisOrg/SFME/blob/master/SFME/ecs/SFME/ecs/system_manager.hpp)
 
