@@ -14,8 +14,7 @@ Include hierarchy can be found [here](#include-hierarchy)
 
 SFME have 3 differents kinds of systems:
 
-* **PreUpdate** : 
-The **PreUpdate** systems are the first to be updated in the game loop, they are generally used to retrieve user input, or manage network events for example.
+* **PreUpdate** : These systems are the first to be updated in the game loop, they are generally used to retrieve user input, or manage network events for example.
 * **LogicUpdate** -> Looped as long as it is allowed (for example GameLogic, Physics, Movement)
 * **PostUpdate** -> Called after the PreUpdate and the LogicUpdate. (for example Rendering, Interpolation)
 
