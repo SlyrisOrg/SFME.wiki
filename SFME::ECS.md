@@ -30,6 +30,9 @@ The pseudo code will look like this :
             updateSystems(SystemType::PostUpdate);
     }
 ```
+This game loop is based on the gafferon on games tutorial: [Fix your timestep](https://gafferongames.com/game-physics/fix-your-timestep)
+
+
 <a id="system-manager"></a>
 ### [SystemManager](https://github.com/SlyrisOrg/SFME/blob/master/SFME/ecs/SFME/ecs/system_manager.hpp)
 
