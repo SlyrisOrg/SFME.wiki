@@ -62,7 +62,7 @@ void update() noexcept;
 This is the function that will update your **systems**.
 Based on the logic of the different kinds of [SFME systems](#system-work), this function will take care of updating your systems in the right order. If you decide to mark a system, it will be automatically deleted at the next loop turn through this function
 
-##### How can i use it ?
+##### How can i use it ? click [here](https://github.com/SlyrisOrg/SFME/blob/master/example/ecs/ecs_system_update_system.cpp) for jump to the source code
 ```cpp
 #include <SFME/ecs/ecs.hpp>
 #include "ecs_common_example.hpp"
