@@ -1,13 +1,16 @@
 Welcome to the page of the SFME::ECS module
 
 ## Modules contents
-
 *   [EntityManager](#entity-manager)
+*   [How works the System](#system-work)
 *   [SystemManager](#system-manager)
 
 A complete example can be found [here](#example)
 
 Include hierarchy can be found [here](#include-hierarchy)
+
+<a id="system-work"></a>
+### How works the System
 
 <a id="system-manager"></a>
 ### [SystemManager](https://github.com/SlyrisOrg/SFME/blob/master/SFME/ecs/SFME/ecs/system_manager.hpp)
