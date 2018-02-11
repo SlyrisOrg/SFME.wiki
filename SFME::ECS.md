@@ -14,6 +14,12 @@ Include hierarchy can be found [here](#include-hierarchy)
 
 This class will manage the **systems** of the entity component system. You will be able to `add`, `remove`, `retrieve` or `delete` systems through it.
 
+#### Class Signature
+```cpp
+template <typename EntityManager>
+class SystemManager final : public sfme::mediator::Receiver<SystemManager<EntityManager>>;
+```
+
 #### Constructor
 ```cpp
 SystemManager(sfme::mediator::EventManager &evtMgr, EntityManager &ettMgr) noexcept;
