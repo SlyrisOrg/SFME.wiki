@@ -27,7 +27,7 @@ class SystemManager final : public sfme::mediator::Receiver<SystemManager<Entity
 SystemManager(sfme::mediator::EventManager &evtMgr, EntityManager &ettMgr) noexcept;
 ```
 ##### Parameters
-* **evtMgr** The event manager will be provided to the system when it is created.
+* **evtMgr** The [event manager](https://github.com/SlyrisOrg/SFME/wiki/SFME::Mediator#event-manager) will be provided to the system when it is created.
 * **ettMgr** The entity manager will be provided to the system when it is created.
 
 <a id="include-hierarchy"></a>
