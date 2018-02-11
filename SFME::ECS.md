@@ -14,6 +14,8 @@ Include hierarchy can be found [here](#include-hierarchy)
 
 This class will manage the **systems** of the entity component system. You will be able to `add`, `remove`, `retrieve` or `delete` systems through it.
 
+The class is **templated** on the entity manager and she is a [receiver](https://github.com/SlyrisOrg/SFME/wiki/SFME::Mediator#receiver).
+
 #### Class Signature
 ```cpp
 template <typename EntityManager>
