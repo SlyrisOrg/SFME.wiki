@@ -10,7 +10,7 @@ A complete example can be found [here](#example)
 Include hierarchy can be found [here](#include-hierarchy)
 
 <a id="system-manager"></a>
-### SystemManager
+### [SystemManager](https://github.com/SlyrisOrg/SFME/blob/master/SFME/ecs/SFME/ecs/system_manager.hpp)
 
 <a id="include-hierarchy"></a>
 ### Include Hierarchy
