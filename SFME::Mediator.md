@@ -18,7 +18,7 @@ Include hierarchy can be found [here](#include-hierarchy)
 <a id="event-manager"></a>
 ### [EventManager](https://github.com/SlyrisOrg/SFME/blob/master/SFME/mediator/SFME/mediator/event_manager.hpp)
 
-This class represents the **SFME** EventManager, you will be able to send and receive events through it's class.
+This class represents the **SFME** EventManager, you will be able to `send` and `receive` events through it's class.
 
 #### Member function : emit
 <img src="https://image.noelshack.com/fichiers/2018/05/7/1517762103-eventmanageremit.png" width="400" height="400" />
