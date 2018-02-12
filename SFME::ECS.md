@@ -86,6 +86,11 @@ int main()
     return 0;
 }
 ```
+#### Member function: createSystem
+```cpp
+template <typename System, typename ...Args>
+System &createSystem(Args &&...args) noexcept;
+```
 
 <a id="include-hierarchy"></a>
 ### Include Hierarchy
