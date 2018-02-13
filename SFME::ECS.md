@@ -16,7 +16,7 @@ SFME have 3 differents kinds of systems:
 
 * **PreUpdate**: These systems are the first to be updated in the game loop, they are generally used to retrieve user input, or manage network events for example.
 * **LogicUpdate**: These systems are the second to be updated in the game loop, they are generally used for game logic such as movement or collisions for example.
-* **PostUpdate** -> Called after the PreUpdate and the LogicUpdate. (for example Rendering, Interpolation)
+* **PostUpdate**: These systems are the last to be updated in the game loop, they are generally used for rendering or interpolation for example.
 
 The pseudo code will look like this :
 ```cpp
