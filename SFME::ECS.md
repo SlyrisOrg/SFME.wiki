@@ -60,7 +60,7 @@ void update() noexcept;
 ```
 ##### Notes
 This is the function that will update your **systems**.
-Based on the logic of the different kinds of [SFME systems](#system-work), this function will take care of updating your systems in the right order. If you decide to mark a system, it will be automatically deleted at the next loop turn through this function
+Based on the logic of the different kinds of [SFME systems](#system-work), this function will take care of updating your systems in the right order. If you decide to mark a system, it will be automatically deleted at the next loop turn through this function. The function will also release the entities marked through the function of the entity manager: sweepEntities.
 
 ##### How can i use it ? click [here](https://github.com/SlyrisOrg/SFME/blob/master/example/ecs/ecs_system_update_system.cpp) for jump to the source code
 ```cpp
