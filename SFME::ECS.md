@@ -95,6 +95,12 @@ System &createSystem(Args &&...args) noexcept;
 * **System** Represents the type of system you want to load.
 * **Args** Represents the arguments possibly necessary to the creation of the system.
 
+##### Return value
+Returns a reference to the loaded System.
+
+##### Note
+If the **system** is already loaded, it will be returned to you
+
 <a id="include-hierarchy"></a>
 ### Include Hierarchy
 <img src="https://image.ibb.co/jQATVn/includehierarchy.png" width="100%" height="100%" />
