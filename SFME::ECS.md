@@ -36,6 +36,9 @@ This game loop is based on the gafferon on games tutorial: [Fix your timestep](h
 <a id="system-manager"></a>
 ### [SystemManager](https://github.com/SlyrisOrg/SFME/blob/master/SFME/ecs/SFME/ecs/system_manager.hpp)
 
+<img src="https://image.noelshack.com/fichiers/2018/07/4/1518724039-sytemmanagerclass.png" width="100%" height="100%" />
+
+
 This class will manage the **systems** of the entity component system. You will be able to `add`, `remove`, `retrieve` or `delete` systems through it.
 
 The class is **templated** on the entity manager and she is a [receiver](https://github.com/SlyrisOrg/SFME/wiki/SFME::Mediator#receiver).
