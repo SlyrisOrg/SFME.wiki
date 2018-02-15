@@ -104,6 +104,39 @@ Returns a reference to the loaded System.
 ##### Note
 If the **system** is already loaded, it will be returned to you.
 
+
+##### How can i use it ? click [here](https://github.com/SlyrisOrg/SFME/blob/master/example/ecs/ecs_system_create_system.cpp) for jump to the source code
+
+```cpp
+#include "ecs_common_example.hpp"
+
+namespace fs = std::experimental::filesystem;
+
+int main()
+{
+    sfme::mediator::EventManager evtMgr;
+    sfme::example::EntityManager ettMgr;
+    sfme::ecs::SystemManager<sfme::example::EntityManager> systemMgr{evtMgr, ettMgr,
+                                                                     fs::current_path() / "example/systems"};
+
+    //! Simple system creation
+    systemMgr.createSystem<sfme::example::system::Logic>();
+
+    //! Simple system creation with user data.
+    systemMgr.createSystem<sfme::example::system::WithUserData>(1, 2);
+
+    //! Multiple systems creation
+    systemMgr.loadSystems<sfme::example::system::PostUpdate, sfme::example::system::PreUpdate>();
+
+    //! Simple plugged system creation
+    systemMgr.loadPlugin("sfme_ecs_foo_plugin_example");
+
+    //! Multiple plugged system creation
+    systemMgr.loadPlugins();
+    return 0;
+}
+```
+
 <a id="include-hierarchy"></a>
 ### Include Hierarchy
 <img src="https://image.ibb.co/jQATVn/includehierarchy.png" width="100%" height="100%" />
