@@ -103,6 +103,7 @@ Returns a reference to the loaded System.
 
 ##### Note
 If the **system** is already loaded, it will be returned to you.
+The **EntityManager** and the **EventManager** will be sent implicitly to the creation of each system.
 
 
 ##### How can i use it ? click [here](https://github.com/SlyrisOrg/SFME/blob/master/example/ecs/ecs_system_create_system.cpp) for jump to the source code
