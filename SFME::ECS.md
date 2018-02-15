@@ -91,6 +91,9 @@ int main()
 template <typename System, typename ...Args>
 System &createSystem(Args &&...args) noexcept;
 ```
+##### Template parameters
+* **System** Represents the type of system you want to load.
+* **Args** Represents the arguments possibly necessary to the creation of the system.
 
 <a id="include-hierarchy"></a>
 ### Include Hierarchy
