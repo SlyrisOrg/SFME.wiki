@@ -99,7 +99,7 @@ System &createSystem(Args &&...args) noexcept;
 Returns a reference to the loaded System.
 
 ##### Note
-If the **system** is already loaded, it will be returned to you
+If the **system** is already loaded, it will be returned to you.
 
 <a id="include-hierarchy"></a>
 ### Include Hierarchy
