@@ -88,7 +88,7 @@ int main()
 ```
 #### Member function: createSystem
 
-<img src="https://image.noelshack.com/fichiers/2018/07/4/1518723161-systemcreatesystem.png" width="80%" height="80%" />
+<img src="https://image.noelshack.com/fichiers/2018/07/4/1518723161-systemcreatesystem.png" width="60%" height="60%" />
 
 ```cpp
 template <typename System, typename ...Args>
