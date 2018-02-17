@@ -154,6 +154,8 @@ bool enableSystem() noexcept
 * **true** Will return true if the system was successfully enabled.
 * **false** Will return false if the system was successfully disabled or the system does not exist.
 
+##### How can i use it ? click [here](https://github.com/SlyrisOrg/SFME/blob/master/example/ecs/ecs_system_enable_disable_system.cpp) for jump to the source code
+
 <a id="include-hierarchy"></a>
 ### Include Hierarchy
 <img src="https://i.imgur.com/CP0IzC6.png" width="100%" height="100%" />
