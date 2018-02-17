@@ -136,7 +136,7 @@ int main()
 }
 ```
 
-#### loadPlugin/loadPlugins/createSystem/loadSystems. click [here](https://github.com/SlyrisOrg/SFME/blob/master/example/ecs/ecs_system_create_system.cpp) for jump to the source code
+#### loadPlugin/loadPlugins/createSystem/loadSystems. Click [here](https://github.com/SlyrisOrg/SFME/blob/master/example/ecs/ecs_system_create_system.cpp) for jump to the source code
 
 ```cpp
 #include "ecs_common_example.hpp"
@@ -178,7 +178,7 @@ sfme::example::plugins::FooSystem::createSystem
 1518859634135 [system_manager] info: sfme_ecs_foo_plugin_example.dll system already loaded
 ```
 
-#### enableSystem/disableSystem enableSystems/disableSystems. Click [here](https://github.com/SlyrisOrg/SFME/blob/master/example/ecs/ecs_system_enable_disable_system.cpp) for jump to the source code
+#### enableSystem/disableSystem/enableSystems/disableSystems. Click [here](https://github.com/SlyrisOrg/SFME/blob/master/example/ecs/ecs_system_enable_disable_system.cpp) for jump to the source code
 
 ```cpp
 #include "ecs_common_example.hpp"
