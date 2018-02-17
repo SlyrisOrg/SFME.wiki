@@ -207,6 +207,12 @@ virtual void sfme::example::system::PreUpdate::update()
 virtual void sfme::example::system::PostUpdate::update()
 ```
 
+#### Member function: disableSystem
+```cpp
+template <typename System>
+bool disableSystem() noexcept
+```
+
 <a id="include-hierarchy"></a>
 ### Include Hierarchy
 <img src="https://i.imgur.com/CP0IzC6.png" width="100%" height="100%" />
