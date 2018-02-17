@@ -110,7 +110,9 @@ bool disableSystem() noexcept
 
 <a id="examples"></a>
 ### Examples
+* [update System](#update-anchor)
 
+<a id="update-anchor"></a>
 #### update click [here](https://github.com/SlyrisOrg/SFME/blob/master/example/ecs/ecs_system_update_system.cpp) for jump to the source code
 ```cpp
 #include <SFME/ecs/ecs.hpp>
