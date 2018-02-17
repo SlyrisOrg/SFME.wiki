@@ -58,6 +58,7 @@ SystemManager(sfme::mediator::EventManager &evtMgr, EntityManager &ettMgr) noexc
 * **evtMgr** The [event manager](https://github.com/SlyrisOrg/SFME/wiki/SFME::Mediator#event-manager) will be provided to the system when it is created.
 * **ettMgr** The entity manager will be provided to the system when it is created.
 
+<a id="update-doc-anchor"></a>
 #### Member function : update
 ```cpp
 void update() noexcept;
@@ -65,6 +66,8 @@ void update() noexcept;
 ##### Notes
 This is the function that will update your **systems**.
 Based on the logic of the different kinds of [SFME systems](#system-work), this function will take care of updating your systems in the right order. If you decide to mark a system, it will be automatically deleted at the next loop turn through this function. The function will also release the entities marked through the function of the entity manager: sweepEntities.
+
+##### Click [here](#update-anchor) for jump to example. 
 
 #### Member function: createSystem
 
@@ -117,7 +120,7 @@ bool disableSystem() noexcept
 * [enableSystem/disableSystem/enableSystems/disableSystems](#ed-anchor)
 
 <a id="update-anchor"></a>
-#### update. Click [here](https://github.com/SlyrisOrg/SFME/blob/master/example/ecs/ecs_system_update_system.cpp) for jump to the source code.
+#### update. Click [here](https://github.com/SlyrisOrg/SFME/blob/master/example/ecs/ecs_system_update_system.cpp) for jump to the source code. Click [here](#update-doc-anchor) for jump back to the function documentation.
 ```cpp
 #include <SFME/ecs/ecs.hpp>
 #include "ecs_common_example.hpp"
