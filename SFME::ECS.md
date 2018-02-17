@@ -156,6 +156,30 @@ bool enableSystem() noexcept
 
 ##### How can i use it ? click [here](https://github.com/SlyrisOrg/SFME/blob/master/example/ecs/ecs_system_enable_disable_system.cpp) for jump to the source code
 
+```cpp
+#include "ecs_common_example.hpp"
+
+int main()
+{
+    sfme::mediator::EventManager evtMgr;
+    sfme::example::EntityManager ettMgr;
+    sfme::ecs::SystemManager<sfme::example::EntityManager> systemMgr{evtMgr, ettMgr};
+
+    systemMgr.loadSystems<sfme::example::system::PostUpdate, sfme::example::system::Logic,
+        sfme::example::system::PreUpdate>();
+    systemMgr.update();
+    systemMgr.disableSystem<sfme::example::system::PreUpdate>();
+    systemMgr.update();
+    systemMgr.enableSystem<sfme::example::system::PreUpdate>();
+    systemMgr.update();
+    systemMgr.disableSystems<sfme::example::system::PreUpdate, sfme::example::system::PostUpdate>();
+    systemMgr.update();
+    systemMgr.enableSystems<sfme::example::system::PreUpdate, sfme::example::system::PostUpdate>();
+    systemMgr.update();
+    return 0;
+}
+```
+
 <a id="include-hierarchy"></a>
 ### Include Hierarchy
 <img src="https://i.imgur.com/CP0IzC6.png" width="100%" height="100%" />
