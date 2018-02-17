@@ -71,9 +71,10 @@ This is the function that will update your **systems**.
 Based on the logic of the different kinds of [SFME systems](#system-work), this function will take care of updating your systems in the right order. If you decide to mark a system, it will be automatically deleted at the next loop turn through this function. The function will also release the entities marked through the function of the entity manager: sweepEntities.
 
 ##### Click [here](#update-anchor) for jump to example. 
----
-#### Member function: createSystem
 
+---
+
+#### Member function: createSystem
 <img src="https://image.noelshack.com/fichiers/2018/07/4/1518723161-systemcreatesystem.png" width="60%" height="60%" />
 
 ```cpp
@@ -90,6 +91,8 @@ Returns a reference to the loaded System.
 ##### Note
 If the **system** is already loaded, it will be returned to you.
 The **EntityManager** and the **EventManager** will be sent implicitly to the creation of each system.
+
+---
 
 #### Member function: enableSystem
 
@@ -110,9 +113,13 @@ template <typename System>
 bool disableSystem() noexcept
 ```
 
+---
+
 <a id="include-hierarchy"></a>
 ### Include Hierarchy
 <img src="https://i.imgur.com/CP0IzC6.png" width="100%" height="100%" />
+
+---
 
 <a id="examples"></a>
 ### Examples
@@ -121,6 +128,8 @@ bool disableSystem() noexcept
 * [update](#update-anchor)
 * [loadSystems/createSystem/loadPlugin/loadPlugins](#create-anchor)
 * [enableSystem/disableSystem/enableSystems/disableSystems](#ed-anchor)
+
+---
 
 <a id="update-anchor"></a>
 #### update. Click [here](https://github.com/SlyrisOrg/SFME/blob/master/example/ecs/ecs_system_update_system.cpp) for jump to the source code. Click [here](#update-doc-anchor) for jump back to the function documentation.
@@ -147,6 +156,8 @@ int main()
     return 0;
 }
 ```
+
+---
 
 <a id="create-anchor"></a>
 #### loadPlugin/loadPlugins/createSystem/loadSystems. Click [here](https://github.com/SlyrisOrg/SFME/blob/master/example/ecs/ecs_system_create_system.cpp) for jump to the source code.
@@ -190,6 +201,8 @@ sfme::example::plugins::BarSystem::createSystem
 sfme::example::plugins::FooSystem::createSystem
 1518859634135 [system_manager] info: sfme_ecs_foo_plugin_example.dll system already loaded
 ```
+
+---
 
 <a id="ed-anchor"></a>
 #### enableSystem/disableSystem/enableSystems/disableSystems. Click [here](https://github.com/SlyrisOrg/SFME/blob/master/example/ecs/ecs_system_enable_disable_system.cpp) for jump to the source code.
