@@ -116,7 +116,7 @@ bool disableSystem() noexcept
 * [enableSystem/disableSystem/enableSystems/disableSystems](#ed-anchor)
 
 <a id="update-anchor"></a>
-#### update click [here](https://github.com/SlyrisOrg/SFME/blob/master/example/ecs/ecs_system_update_system.cpp) for jump to the source code
+#### update. Click [here](https://github.com/SlyrisOrg/SFME/blob/master/example/ecs/ecs_system_update_system.cpp) for jump to the source code.
 ```cpp
 #include <SFME/ecs/ecs.hpp>
 #include "ecs_common_example.hpp"
@@ -141,7 +141,7 @@ int main()
 }
 ```
 
-#### loadPlugin/loadPlugins/createSystem/loadSystems. Click [here](https://github.com/SlyrisOrg/SFME/blob/master/example/ecs/ecs_system_create_system.cpp) for jump to the source code
+#### loadPlugin/loadPlugins/createSystem/loadSystems. Click [here](https://github.com/SlyrisOrg/SFME/blob/master/example/ecs/ecs_system_create_system.cpp) for jump to the source code.
 
 ```cpp
 #include "ecs_common_example.hpp"
@@ -184,7 +184,7 @@ sfme::example::plugins::FooSystem::createSystem
 ```
 
 <a id="ed-anchor"></a>
-#### enableSystem/disableSystem/enableSystems/disableSystems. Click [here](https://github.com/SlyrisOrg/SFME/blob/master/example/ecs/ecs_system_enable_disable_system.cpp) for jump to the source code
+#### enableSystem/disableSystem/enableSystems/disableSystems. Click [here](https://github.com/SlyrisOrg/SFME/blob/master/example/ecs/ecs_system_enable_disable_system.cpp) for jump to the source code.
 
 ```cpp
 #include "ecs_common_example.hpp"
