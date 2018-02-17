@@ -34,7 +34,7 @@ The pseudo code will look like this :
     }
 ```
 This game loop is based on the gafferon on games tutorial: [Fix your timestep](https://gafferongames.com/game-physics/fix-your-timestep)
-
+---
 
 <a id="system-manager"></a>
 ### [SystemManager](https://github.com/SlyrisOrg/SFME/blob/master/SFME/ecs/SFME/ecs/system_manager.hpp)
@@ -51,7 +51,7 @@ The class is **templated** on the entity manager and she is a [receiver](https:/
 template <typename EntityManager>
 class SystemManager final : public sfme::mediator::Receiver<SystemManager<EntityManager>>;
 ```
-
+---
 #### Constructor
 ```cpp
 SystemManager(sfme::mediator::EventManager &evtMgr, EntityManager &ettMgr) noexcept;
@@ -70,7 +70,7 @@ This is the function that will update your **systems**.
 Based on the logic of the different kinds of [SFME systems](#system-work), this function will take care of updating your systems in the right order. If you decide to mark a system, it will be automatically deleted at the next loop turn through this function. The function will also release the entities marked through the function of the entity manager: sweepEntities.
 
 ##### Click [here](#update-anchor) for jump to example. 
-
+---
 #### Member function: createSystem
 
 <img src="https://image.noelshack.com/fichiers/2018/07/4/1518723161-systemcreatesystem.png" width="60%" height="60%" />
