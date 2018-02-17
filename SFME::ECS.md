@@ -97,6 +97,7 @@ The **EntityManager** and the **EventManager** will be sent implicitly to the cr
 
 ---
 
+<a id="ed-doc-anchor"></a>
 #### Member function: enableSystem
 
 ```cpp
@@ -109,6 +110,10 @@ bool enableSystem() noexcept
 ##### Return value
 * **true** Will return true if the system was successfully enabled.
 * **false** Will return false if the system was successfully disabled or the system does not exist.
+
+##### Click [here](#ed-anchor) for jump to example.
+
+---
 
 #### Member function: disableSystem
 ```cpp
@@ -208,7 +213,7 @@ sfme::example::plugins::FooSystem::createSystem
 ---
 
 <a id="ed-anchor"></a>
-#### enableSystem/disableSystem/enableSystems/disableSystems. Click [here](https://github.com/SlyrisOrg/SFME/blob/master/example/ecs/ecs_system_enable_disable_system.cpp) for jump to the source code.
+#### enableSystem/disableSystem/enableSystems/disableSystems. Click [here](https://github.com/SlyrisOrg/SFME/blob/master/example/ecs/ecs_system_enable_disable_system.cpp) for jump to the source code. Click [here](#ed-doc-anchor) for jump back to the function documentation.
 
 ```cpp
 #include "ecs_common_example.hpp"
