@@ -141,13 +141,15 @@ int main()
 }
 ```
 Expected output:
-`1 2
+```
+1 2
 sfme::example::plugins::FooSystem::createSystem
 1518859634113 [system_manager] debug: sfme_ecs_foo_plugin_example has been successfully loaded.
 sfme::example::plugins::BarSystem::createSystem
 1518859634124 [system_manager] debug: sfme_ecs_bar_plugin_example.dll has been successfully loaded.
 sfme::example::plugins::FooSystem::createSystem
-1518859634135 [system_manager] info: sfme_ecs_foo_plugin_example.dll system already loaded`
+1518859634135 [system_manager] info: sfme_ecs_foo_plugin_example.dll system already loaded
+```
 
 #### Member function: enableSystem
 
