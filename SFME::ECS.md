@@ -66,30 +66,6 @@ void update() noexcept;
 This is the function that will update your **systems**.
 Based on the logic of the different kinds of [SFME systems](#system-work), this function will take care of updating your systems in the right order. If you decide to mark a system, it will be automatically deleted at the next loop turn through this function. The function will also release the entities marked through the function of the entity manager: sweepEntities.
 
-##### How can i use it ? click [here](https://github.com/SlyrisOrg/SFME/blob/master/example/ecs/ecs_system_update_system.cpp) for jump to the source code
-```cpp
-#include <SFME/ecs/ecs.hpp>
-#include "ecs_common_example.hpp"
-
-int main()
-{
-    //! Managers
-    sfme::mediator::EventManager evtMgr;
-    sfme::example::EntityManager ettMgr;
-    sfme::ecs::SystemManager<sfme::example::EntityManager> systemMgr{evtMgr, ettMgr};
-
-    //! System Loading
-    systemMgr.loadSystems<sfme::example::system::PostUpdate,
-        sfme::example::system::PreUpdate,
-        sfme::example::system::Logic>();
-
-    //! Game Loop
-    for (int i = 0; i < 50000; ++i) {
-        systemMgr.update();
-    }
-    return 0;
-}
-```
 #### Member function: createSystem
 
 <img src="https://image.noelshack.com/fichiers/2018/07/4/1518723161-systemcreatesystem.png" width="60%" height="60%" />
@@ -135,7 +111,32 @@ bool disableSystem() noexcept
 <a id="examples"></a>
 ### Examples
 
-#### loadPlugin/loadPlugins createSystem/loadSystems. click [here](https://github.com/SlyrisOrg/SFME/blob/master/example/ecs/ecs_system_create_system.cpp) for jump to the source code
+#### update click [here](https://github.com/SlyrisOrg/SFME/blob/master/example/ecs/ecs_system_update_system.cpp) for jump to the source code
+```cpp
+#include <SFME/ecs/ecs.hpp>
+#include "ecs_common_example.hpp"
+
+int main()
+{
+    //! Managers
+    sfme::mediator::EventManager evtMgr;
+    sfme::example::EntityManager ettMgr;
+    sfme::ecs::SystemManager<sfme::example::EntityManager> systemMgr{evtMgr, ettMgr};
+
+    //! System Loading
+    systemMgr.loadSystems<sfme::example::system::PostUpdate,
+        sfme::example::system::PreUpdate,
+        sfme::example::system::Logic>();
+
+    //! Game Loop
+    for (int i = 0; i < 50000; ++i) {
+        systemMgr.update();
+    }
+    return 0;
+}
+```
+
+#### loadPlugin/loadPlugins/createSystem/loadSystems. click [here](https://github.com/SlyrisOrg/SFME/blob/master/example/ecs/ecs_system_create_system.cpp) for jump to the source code
 
 ```cpp
 #include "ecs_common_example.hpp"
