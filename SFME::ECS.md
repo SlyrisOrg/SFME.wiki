@@ -147,6 +147,12 @@ int main()
 template <typename System>
 bool enableSystem() noexcept
 ```
+##### Template parameters
+* **System** Represents the type of system you want to enable.
+
+##### Return value
+* **true** Will return true if the system was successfully enabled.
+* **false** Will return false if the system was successfully disabled or the system does not exist.
 
 <a id="include-hierarchy"></a>
 ### Include Hierarchy
