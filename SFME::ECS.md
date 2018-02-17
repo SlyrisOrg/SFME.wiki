@@ -74,6 +74,7 @@ Based on the logic of the different kinds of [SFME systems](#system-work), this 
 
 ---
 
+<a id="create-doc-anchor"></a>
 #### Member function: createSystem
 <img src="https://image.noelshack.com/fichiers/2018/07/4/1518723161-systemcreatesystem.png" width="60%" height="60%" />
 
@@ -91,6 +92,8 @@ Returns a reference to the loaded System.
 ##### Note
 If the **system** is already loaded, it will be returned to you.
 The **EntityManager** and the **EventManager** will be sent implicitly to the creation of each system.
+
+##### Click [here](#create-anchor) for jump to example.
 
 ---
 
@@ -160,7 +163,7 @@ int main()
 ---
 
 <a id="create-anchor"></a>
-#### loadPlugin/loadPlugins/createSystem/loadSystems. Click [here](https://github.com/SlyrisOrg/SFME/blob/master/example/ecs/ecs_system_create_system.cpp) for jump to the source code.
+#### loadPlugin/loadPlugins/createSystem/loadSystems. Click [here](https://github.com/SlyrisOrg/SFME/blob/master/example/ecs/ecs_system_create_system.cpp) for jump to the source code. Click [here](#create-doc-anchor) for jump back to the function documentation.
 
 ```cpp
 #include "ecs_common_example.hpp"
