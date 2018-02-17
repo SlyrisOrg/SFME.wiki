@@ -110,7 +110,10 @@ bool disableSystem() noexcept
 
 <a id="examples"></a>
 ### Examples
-* [update System](#update-anchor)
+
+#### SystemManager
+* [update](#update-anchor)
+* [enableSystem/disableSystem/enableSystems/disableSystems](#ed-anchor)
 
 <a id="update-anchor"></a>
 #### update click [here](https://github.com/SlyrisOrg/SFME/blob/master/example/ecs/ecs_system_update_system.cpp) for jump to the source code
@@ -180,6 +183,7 @@ sfme::example::plugins::FooSystem::createSystem
 1518859634135 [system_manager] info: sfme_ecs_foo_plugin_example.dll system already loaded
 ```
 
+<a id="ed-anchor"></a>
 #### enableSystem/disableSystem/enableSystems/disableSystems. Click [here](https://github.com/SlyrisOrg/SFME/blob/master/example/ecs/ecs_system_enable_disable_system.cpp) for jump to the source code
 
 ```cpp
