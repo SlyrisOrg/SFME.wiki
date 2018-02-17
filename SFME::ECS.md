@@ -4,6 +4,7 @@ Welcome to the page of the SFME::ECS module
 *   [EntityManager](#entity-manager)
 *   [How works the System](#system-work)
 *   [SystemManager](#system-manager)
+*   [Examples](#examples)
 
 A complete example can be found [here](#example)
 
@@ -164,7 +165,20 @@ bool enableSystem() noexcept
 * **true** Will return true if the system was successfully enabled.
 * **false** Will return false if the system was successfully disabled or the system does not exist.
 
-##### How can i use it ? click [here](https://github.com/SlyrisOrg/SFME/blob/master/example/ecs/ecs_system_enable_disable_system.cpp) for jump to the source code
+#### Member function: disableSystem
+```cpp
+template <typename System>
+bool disableSystem() noexcept
+```
+
+<a id="include-hierarchy"></a>
+### Include Hierarchy
+<img src="https://i.imgur.com/CP0IzC6.png" width="100%" height="100%" />
+
+<a id="examples"></a>
+### Examples
+
+#### enableSystem/disableSystem enableSystems/disableSystems How can i use it ? click [here](https://github.com/SlyrisOrg/SFME/blob/master/example/ecs/ecs_system_enable_disable_system.cpp) for jump to the source code
 
 ```cpp
 #include "ecs_common_example.hpp"
@@ -206,13 +220,3 @@ virtual void sfme::example::system::PostUpdate::update()
 virtual void sfme::example::system::PreUpdate::update()
 virtual void sfme::example::system::PostUpdate::update()
 ```
-
-#### Member function: disableSystem
-```cpp
-template <typename System>
-bool disableSystem() noexcept
-```
-
-<a id="include-hierarchy"></a>
-### Include Hierarchy
-<img src="https://i.imgur.com/CP0IzC6.png" width="100%" height="100%" />
