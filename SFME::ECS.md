@@ -141,6 +141,13 @@ int main()
 }
 ```
 
+#### Member function: enableSystem
+
+```cpp
+template <typename System>
+bool enableSystem() noexcept
+```
+
 <a id="include-hierarchy"></a>
 ### Include Hierarchy
 <img src="https://i.imgur.com/CP0IzC6.png" width="100%" height="100%" />
