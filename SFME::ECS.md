@@ -113,6 +113,7 @@ bool disableSystem() noexcept
 
 #### SystemManager
 * [update](#update-anchor)
+* [loadSystems/createSystem/loadPlugin/loadPlugins](#create-anchor)
 * [enableSystem/disableSystem/enableSystems/disableSystems](#ed-anchor)
 
 <a id="update-anchor"></a>
@@ -141,6 +142,7 @@ int main()
 }
 ```
 
+<a id="create-anchor"></a>
 #### loadPlugin/loadPlugins/createSystem/loadSystems. Click [here](https://github.com/SlyrisOrg/SFME/blob/master/example/ecs/ecs_system_create_system.cpp) for jump to the source code.
 
 ```cpp
