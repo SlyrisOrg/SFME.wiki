@@ -109,8 +109,33 @@ Returns a reference to the loaded System.
 If the **system** is already loaded, it will be returned to you.
 The **EntityManager** and the **EventManager** will be sent implicitly to the creation of each system.
 
+#### Member function: enableSystem
 
-##### How can i use it ? click [here](https://github.com/SlyrisOrg/SFME/blob/master/example/ecs/ecs_system_create_system.cpp) for jump to the source code
+```cpp
+template <typename System>
+bool enableSystem() noexcept
+```
+##### Template parameters
+* **System** Represents the type of system you want to enable.
+
+##### Return value
+* **true** Will return true if the system was successfully enabled.
+* **false** Will return false if the system was successfully disabled or the system does not exist.
+
+#### Member function: disableSystem
+```cpp
+template <typename System>
+bool disableSystem() noexcept
+```
+
+<a id="include-hierarchy"></a>
+### Include Hierarchy
+<img src="https://i.imgur.com/CP0IzC6.png" width="100%" height="100%" />
+
+<a id="examples"></a>
+### Examples
+
+#### loadPlugin/loadPlugins createSystem/loadSystems. click [here](https://github.com/SlyrisOrg/SFME/blob/master/example/ecs/ecs_system_create_system.cpp) for jump to the source code
 
 ```cpp
 #include "ecs_common_example.hpp"
@@ -151,32 +176,6 @@ sfme::example::plugins::BarSystem::createSystem
 sfme::example::plugins::FooSystem::createSystem
 1518859634135 [system_manager] info: sfme_ecs_foo_plugin_example.dll system already loaded
 ```
-
-#### Member function: enableSystem
-
-```cpp
-template <typename System>
-bool enableSystem() noexcept
-```
-##### Template parameters
-* **System** Represents the type of system you want to enable.
-
-##### Return value
-* **true** Will return true if the system was successfully enabled.
-* **false** Will return false if the system was successfully disabled or the system does not exist.
-
-#### Member function: disableSystem
-```cpp
-template <typename System>
-bool disableSystem() noexcept
-```
-
-<a id="include-hierarchy"></a>
-### Include Hierarchy
-<img src="https://i.imgur.com/CP0IzC6.png" width="100%" height="100%" />
-
-<a id="examples"></a>
-### Examples
 
 #### enableSystem/disableSystem enableSystems/disableSystems. Click [here](https://github.com/SlyrisOrg/SFME/blob/master/example/ecs/ecs_system_enable_disable_system.cpp) for jump to the source code
 
