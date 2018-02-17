@@ -178,7 +178,7 @@ bool disableSystem() noexcept
 <a id="examples"></a>
 ### Examples
 
-#### enableSystem/disableSystem enableSystems/disableSystems How can i use it ? click [here](https://github.com/SlyrisOrg/SFME/blob/master/example/ecs/ecs_system_enable_disable_system.cpp) for jump to the source code
+#### enableSystem/disableSystem enableSystems/disableSystems. Click [here](https://github.com/SlyrisOrg/SFME/blob/master/example/ecs/ecs_system_enable_disable_system.cpp) for jump to the source code
 
 ```cpp
 #include "ecs_common_example.hpp"
