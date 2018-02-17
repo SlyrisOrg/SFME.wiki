@@ -10,6 +10,8 @@ A complete example can be found [here](#example)
 
 Include hierarchy can be found [here](#include-hierarchy)
 
+---
+
 <a id="system-work"></a>
 ### How works the System
 
