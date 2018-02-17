@@ -179,6 +179,23 @@ int main()
     return 0;
 }
 ```
+Expected output:
+
+```
+virtual void sfme::example::system::PreUpdate::update()
+virtual void sfme::example::system::PostUpdate::update()
+1518859548747 [system_manager] debug: PreUpdate has been disabled
+virtual void sfme::example::system::PostUpdate::update()
+1518859548748 [system_manager] debug: PreUpdate has been enabled
+virtual void sfme::example::system::PreUpdate::update()
+virtual void sfme::example::system::PostUpdate::update()
+1518859548748 [system_manager] debug: PreUpdate has been disabled
+1518859548748 [system_manager] debug: PostUpdate has been disabled
+1518859548748 [system_manager] debug: PreUpdate has been enabled
+1518859548748 [system_manager] debug: PostUpdate has been enabled
+virtual void sfme::example::system::PreUpdate::update()
+virtual void sfme::example::system::PostUpdate::update()
+```
 
 <a id="include-hierarchy"></a>
 ### Include Hierarchy
